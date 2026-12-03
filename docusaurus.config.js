@@ -99,7 +99,7 @@ const config = {
             position: 'left',
             label: 'Руководство пользователя',
           },
-          { href: 'https://example.com/',
+          { href: 'https://asp.atom.auto/technical-documentation',
             label: 'Техническая документация',
             position: 'left'
           },
